@@ -1,351 +1,278 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#181818">
-    <title>URBAN CUTS | Barbería Premium</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <style>
-        :root {
-            color-scheme: dark;
-            --fondo: #101010;
-            --superficie: #202020;
-            --dorado: #d6aa55;
-            --texto-suave: #ccc;
-        }
+<title>EDU BARBER SHOP</title>
 
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
 
-        html {
-            scroll-behavior: smooth;
-            scroll-padding-top: 6rem;
-        }
+html {
+  scroll-behavior: smooth;
+}
 
-        body {
-            min-width: 320px;
-            background: var(--fondo);
-            color: white;
-            font-family: Arial, sans-serif;
-        }
+body {
+  background-color: #080808;
+  color: #ffffff;
+  font-family: Arial, sans-serif;
+}
 
-        header {
-            position: sticky;
-            top: 0;
-            z-index: 10;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 1.5rem;
-            padding: 1rem clamp(1rem, 5vw, 8%);
-            background: #181818;
-        }
+header {
+  background: #050505;
+  text-align: center;
+  padding: 30px 15px;
+  border-bottom: 2px solid #c9a44c;
+}
 
-        .logo {
-            flex: 0 0 auto;
-            color: var(--dorado);
-            font-size: clamp(1.15rem, 3vw, 1.55rem);
-            font-weight: 700;
-            letter-spacing: 0.1em;
-            text-decoration: none;
-        }
+.logo {
+  color: #d6b15b;
+  font-size: 36px;
+  font-weight: bold;
+  letter-spacing: 4px;
+}
 
-        nav {
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: flex-end;
-            gap: 0.5rem clamp(0.75rem, 2.5vw, 1.5rem);
-        }
+header p {
+  color: #ffffff;
+  margin-top: 12px;
+  letter-spacing: 3px;
+}
 
-        nav a {
-            padding: 0.4rem 0;
-            color: white;
-            font-size: 0.95rem;
-            font-weight: 700;
-            text-decoration: none;
-            transition: color 0.2s ease;
-        }
+nav {
+  background: #111111;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+  padding: 20px;
+}
 
-        nav a:hover {
-            color: var(--dorado);
-        }
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
 
-        a:focus-visible {
-            outline: 2px solid var(--dorado);
-            outline-offset: 4px;
-        }
+nav a:hover {
+  color: #d6b15b;
+}
 
-        .inicio {
-            min-height: min(680px, calc(100svh - 5rem));
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            align-items: center;
-            padding: clamp(4rem, 12vw, 7rem) 1.25rem;
-            text-align: center;
-            background:
-                linear-gradient(#0009, #0009),
-                url("https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=1400");
-            background-size: cover;
-            background-position: center;
-        }
+.hero {
+  min-height: 420px;
+  background: linear-gradient(#000b,#000b);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 40px 20px;
+}
 
-        .inicio h1 {
-            max-width: 16ch;
-            margin-bottom: 1.25rem;
-            color: var(--dorado);
-            font-size: clamp(2.25rem, 7vw, 3.5rem);
-            line-height: 1.1;
-        }
+.hero h1 {
+  color: #d6b15b;
+  font-size: 46px;
+  margin-bottom: 20px;
+}
 
-        .inicio p {
-            margin-bottom: 1.75rem;
-            font-size: clamp(1rem, 3vw, 1.25rem);
-        }
+.hero p {
+  color: #ffffff;
+  font-size: 19px;
+  line-height: 1.6;
+}
 
-        .boton {
-            display: inline-flex;
-            min-height: 48px;
-            align-items: center;
-            justify-content: center;
-            padding: 0.85rem 1.5rem;
-            border-radius: 5px;
-            background: var(--dorado);
-            color: #111;
-            font-weight: 700;
-            text-align: center;
-            text-decoration: none;
-            transition: background-color 0.2s ease, transform 0.2s ease;
-        }
+section {
+  padding: 65px 20px;
+  text-align: center;
+}
 
-        .boton:hover {
-            transform: translateY(-2px);
-            background: white;
-        }
+h2 {
+  color: #d6b15b;
+  font-size: 32px;
+  margin-bottom: 35px;
+}
 
-        .seccion {
-            padding: clamp(3.5rem, 9vw, 5.5rem) clamp(1rem, 8vw, 8%);
-            scroll-margin-top: 5rem;
-            text-align: center;
-        }
+.galeria {
+  max-width: 1100px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+}
 
-        .titulo {
-            margin-bottom: clamp(1.75rem, 5vw, 2.5rem);
-            color: var(--dorado);
-            font-size: clamp(1.75rem, 5vw, 2.2rem);
-        }
+.galeria img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  border: 2px solid #c9a44c;
+  border-radius: 10px;
+}
 
-        .servicios {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
-            gap: 1.25rem;
-        }
+#servicios {
+  background: #111111;
+}
 
-        .tarjeta {
-            padding: clamp(1.5rem, 4vw, 2.2rem) 1.25rem;
-            border: 1px solid #444;
-            border-radius: 12px;
-            background: var(--superficie);
-            transition: transform 0.2s ease, border-color 0.2s ease;
-        }
+.precios {
+  max-width: 700px;
+  margin: auto;
+}
 
-        .tarjeta:hover {
-            transform: translateY(-5px);
-            border-color: var(--dorado);
-        }
+.servicio {
+  background: #1c1c1c;
+  border: 1px solid #333333;
+  border-left: 4px solid #d6b15b;
+  border-radius: 8px;
+  padding: 25px;
+  margin-bottom: 18px;
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  color: white;
+  text-align: left;
+}
 
-        .tarjeta h3 {
-            margin-bottom: 0.9rem;
-            font-size: 1.3rem;
-        }
+.precio {
+  color: #d6b15b;
+  font-weight: bold;
+  white-space: nowrap;
+}
 
-        .tarjeta p {
-            color: var(--texto-suave);
-            line-height: 1.6;
-        }
+.contacto {
+  background: #080808;
+}
 
-        .precio {
-            margin-top: 1.25rem;
-            color: var(--dorado);
-            font-size: 1.55rem;
-            font-weight: 700;
-        }
+.contacto p {
+  color: white;
+  font-size: 18px;
+}
 
-        .galeria {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
-            gap: 1.25rem;
-        }
+.boton {
+  display: inline-block;
+  background: #d6b15b;
+  color: #080808;
+  text-decoration: none;
+  padding: 16px 35px;
+  border-radius: 5px;
+  margin-top: 25px;
+  font-weight: bold;
+}
 
-        .galeria img {
-            display: block;
-            width: 100%;
-            height: clamp(190px, 27vw, 270px);
-            border-radius: 10px;
-            object-fit: cover;
-            transition: transform 0.2s ease;
-        }
+.boton:hover {
+  background: white;
+}
 
-        .galeria img:hover {
-            transform: scale(1.02);
-        }
+footer {
+  background: #050505;
+  color: #aaaaaa;
+  text-align: center;
+  padding: 28px;
+  border-top: 1px solid #c9a44c;
+}
 
-        .nosotros p {
-            max-width: 44rem;
-            margin: 0 auto;
-            color: var(--texto-suave);
-            font-size: clamp(1rem, 3vw, 1.125rem);
-            line-height: 1.8;
-        }
+@media(max-width: 650px) {
+  .logo {
+    font-size: 26px;
+  }
 
-        .contacto p {
-            margin: 1rem 0;
-            font-size: clamp(1rem, 3vw, 1.125rem);
-        }
+  .hero h1 {
+    font-size: 32px;
+  }
 
-        .contacto .boton {
-            margin-top: 1rem;
-        }
+  .galeria {
+    grid-template-columns: 1fr;
+  }
 
-        footer {
-            padding: 1.5rem 1rem;
-            background: #181818;
-            color: #aaa;
-            text-align: center;
-        }
+  .galeria img {
+    height: 280px;
+  }
 
-        @media (max-width: 700px) {
-            header {
-                flex-direction: column;
-                gap: 0.65rem;
-            }
+  nav {
+    gap: 18px;
+  }
 
-            nav {
-                justify-content: center;
-                gap: 0.25rem 1rem;
-            }
-
-            nav a {
-                font-size: 0.875rem;
-            }
-        }
-
-        @media (max-width: 380px) {
-            nav {
-                column-gap: 0.7rem;
-            }
-
-            nav a {
-                font-size: 0.8rem;
-            }
-
-            .inicio {
-                min-height: 28rem;
-            }
-
-            .contacto .boton {
-                width: 100%;
-            }
-        }
-
-        @media (prefers-reduced-motion: reduce) {
-            html {
-                scroll-behavior: auto;
-            }
-
-            *,
-            *::before,
-            *::after {
-                transition-duration: 0.01ms !important;
-            }
-        }
-    </style>
+  .servicio {
+    flex-direction: column;
+  }
+}
+</style>
 </head>
 
 <body>
-    <header>
-        <a class="logo" href="#inicio">URBAN CUTS</a>
-        <nav aria-label="Navegación principal">
-            <a href="#inicio">Inicio</a>
-            <a href="#servicios">Servicios</a>
-            <a href="#galeria">Galería</a>
-            <a href="#nosotros">Nosotros</a>
-            <a href="#contacto">Contacto</a>
-        </nav>
-    </header>
 
-    <main>
-        <section id="inicio" class="inicio">
-            <h1>Tu estilo, nuestra pasión.</h1>
-            <p>Descubre tu mejor versión con Urban Cuts.</p>
-            <a href="#servicios" class="boton">Ver servicios</a>
-        </section>
+<header>
+  <div class="logo">EDU BARBER SHOP</div>
+  <p>ESTILO · PRECISIÓN · PERSONALIDAD</p>
+</header>
 
-        <section id="servicios" class="seccion">
-            <h2 class="titulo">Nuestros servicios</h2>
-            <div class="servicios">
-                <article class="tarjeta">
-                    <h3>✂️ Corte clásico</h3>
-                    <p>Un estilo elegante y tradicional.</p>
-                    <div class="precio">$8.000</div>
-                </article>
-                <article class="tarjeta">
-                    <h3>🔥 Degradado</h3>
-                    <p>Un corte moderno y personalizado.</p>
-                    <div class="precio">$10.000</div>
-                </article>
-                <article class="tarjeta">
-                    <h3>🧔 Arreglo de barba</h3>
-                    <p>Un acabado limpio y prolijo.</p>
-                    <div class="precio">$6.000</div>
-                </article>
-                <article class="tarjeta">
-                    <h3>💈 Corte + Barba</h3>
-                    <p>Una experiencia completa.</p>
-                    <div class="precio">$14.000</div>
-                </article>
-            </div>
-        </section>
+<nav>
+  <a href="#inicio">INICIO</a>
+  <a href="#galeria">GALERÍA</a>
+  <a href="#servicios">SERVICIOS</a>
+  <a href="#contacto">CONTACTO</a>
+</nav>
 
-        <section id="galeria" class="seccion">
-            <h2 class="titulo">Nuestra galería</h2>
-            <div class="galeria">
-                <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=600" alt="Interior de barbería" loading="lazy">
-                <img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?w=600" alt="Trabajo de barbería" loading="lazy">
-                <img src="https://images.unsplash.com/photo-1622286342621-4bd786c2447c?w=600" alt="Corte moderno" loading="lazy">
-            </div>
-        </section>
+<div class="hero" id="inicio">
+  <h1>BIENVENIDO A EDU BARBER SHOP</h1>
+  <p>Tu estilo comienza aquí.</p>
+  <p>Calidad, precisión y personalidad en cada corte.</p>
+</div>
 
-        <section id="nosotros" class="seccion nosotros">
-            <h2 class="titulo">Sobre nosotros</h2>
-            <p>
-                En Urban Cuts creemos que un buen corte de cabello es mucho más que una apariencia.
-                Es personalidad, confianza y estilo. Nuestro objetivo es ofrecer una experiencia
-                profesional y personalizada para cada cliente.
-            </p>
-        </section>
+<section id="galeria">
+  <h2>NUESTROS TRABAJOS</h2>
 
-        <section id="contacto" class="seccion contacto">
-            <h2 class="titulo">Contáctanos</h2>
-            <p>📍 Santiago, Chile</p>
-            <p>📞 +56 9 1234 5678</p>
-            <p>🕒 Lunes a sábado: 10:00 a 20:00</p>
-            <a
-                href="https://wa.me/56912345678?text=Hola%2C%20quiero%20reservar%20una%20hora"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="boton">
-                Reservar por WhatsApp
-            </a>
-        </section>
-    </main>
+  <div class="galeria">
 
-    <footer>
-        <p>© 2026 URBAN CUTS | Todos los derechos reservados.</p>
-    </footer>
+    <img src="IMG-20261223-WA0013.jpg"
+    alt="Trabajo de barbería 1">
+
+    <img src="IMG-1223-WA0011-copia.jpg"
+    alt="Trabajo de barbería 2">
+
+    <img src="IMG-20261223-WA0010-copia.jpg"
+    alt="Trabajo de barbería 3">
+
+    <img src="file_00000000357c920e95a25f55e9cf0ece.png"
+    alt="Trabajo de barbería 4">
+
+  </div>
+</section>
+
+<section id="servicios">
+  <h2>NUESTROS SERVICIOS</h2>
+
+  <div class="precios">
+
+    <div class="servicio">
+      <span>Corte de cabello + cejas</span>
+      <span class="precio">$12.000</span>
+    </div>
+
+    <div class="servicio">
+      <span>Corte de cabello + barba</span>
+      <span class="precio">Consultar precio</span>
+    </div>
+
+  </div>
+</section>
+
+<section class="contacto" id="contacto">
+  <h2>AGENDA TU HORA</h2>
+  <p>Contáctanos para reservar tu próximo corte.</p>
+
+  <a class="boton" href="https://wa.me/"
+  target="_blank">
+    CONTACTAR
+  </a>
+</section>
+
+<footer>
+  © 2026 EDU BARBER SHOP
+  <p>ESTILO Y CALIDAD EN CADA CORTE</p>
+</footer>
+
 </body>
 </html>
