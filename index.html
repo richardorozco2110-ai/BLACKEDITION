@@ -10,20 +10,17 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-}
-
-html {
     scroll-behavior: smooth;
 }
 
 body {
     font-family: Arial, sans-serif;
-    background: #fff;
+    background: white;
     color: #111;
 }
 
 header {
-    padding: 22px 8%;
+    padding: 25px 8%;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -45,41 +42,33 @@ nav a {
 }
 
 .hero {
-    min-height: 550px;
+    min-height: 420px;
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
     text-align: center;
-    padding: 50px 20px;
-    background: #f5f5f5;
+    padding: 40px 20px;
 }
 
 .hero h1 {
     font-size: clamp(38px, 7vw, 75px);
-    letter-spacing: 4px;
-    font-weight: 900;
-}
-
-.hero h2 {
-    font-size: 20px;
-    margin: 20px 0;
-    letter-spacing: 3px;
+    letter-spacing: 5px;
 }
 
 .hero p {
+    margin-top: 18px;
+    font-size: 17px;
     color: #555;
-    max-width: 550px;
-    line-height: 1.7;
 }
 
 .btn {
     display: inline-block;
+    margin-top: 28px;
+    padding: 15px 30px;
     background: #111;
     color: white;
     text-decoration: none;
-    padding: 15px 30px;
-    margin-top: 25px;
     font-weight: bold;
     transition: .3s;
 }
@@ -89,108 +78,68 @@ nav a {
 }
 
 section {
-    padding: 75px 8%;
-    text-align: center;
+    padding: 65px 8%;
 }
 
-.section-title {
-    font-size: 35px;
-    margin-bottom: 15px;
+h2 {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 35px;
     letter-spacing: 2px;
 }
 
-.description {
-    color: #666;
-    margin-bottom: 35px;
+.servicios {
+    background: #f7f7f7;
 }
 
-.services {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-    gap: 25px;
-    max-width: 900px;
-    margin: auto;
+.servicio {
+    max-width: 650px;
+    margin: 15px auto;
+    padding: 22px;
+    border-bottom: 1px solid #ccc;
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    font-size: 16px;
 }
 
-.service {
-    border: 1px solid #ddd;
-    padding: 35px 20px;
-    transition: .3s;
-}
-
-.service:hover {
-    transform: translateY(-5px);
-    border-color: #111;
-}
-
-.service h3 {
-    margin-bottom: 15px;
-}
-
-.price {
-    font-size: 30px;
-    font-weight: 900;
-    margin-top: 15px;
-}
-
-.gallery {
-    background: #f5f5f5;
-}
-
-.photos {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    gap: 20px;
-    max-width: 1100px;
-    margin: auto;
-}
-
-.photos img {
-    width: 100%;
-    height: 280px;
-    object-fit: cover;
-    border-radius: 4px;
-}
-
-.about p {
-    max-width: 700px;
-    margin: auto;
-    line-height: 1.9;
-    color: #555;
-}
-
-.contact {
-    background: #111;
-    color: white;
-}
-
-.contact p {
-    margin: 15px 0;
-    line-height: 1.7;
-}
-
-.contact .btn {
-    background: white;
-    color: black;
-}
-
-.social a {
-    display: inline-block;
-    color: white;
-    margin: 12px;
-    text-decoration: none;
+.precio {
     font-weight: bold;
 }
 
-footer {
-    background: #080808;
-    color: #aaa;
-    padding: 25px;
-    text-align: center;
-    font-size: 13px;
+.galeria {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
 }
 
-@media(max-width: 600px) {
+.galeria img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    display: block;
+    background: #eee;
+}
+
+.nosotros {
+    text-align: center;
+    background: #f7f7f7;
+    line-height: 1.8;
+}
+
+.contacto {
+    text-align: center;
+    line-height: 2;
+}
+
+footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+@media(max-width: 650px) {
     header {
         flex-direction: column;
         gap: 18px;
@@ -199,6 +148,14 @@ footer {
     nav a {
         margin: 0 7px;
         font-size: 12px;
+    }
+
+    .galeria {
+        grid-template-columns: 1fr;
+    }
+
+    .galeria img {
+        height: 300px;
     }
 }
 </style>
@@ -220,92 +177,62 @@ footer {
 
 <section class="hero" id="inicio">
     <h1>EDU BARBER SHOP</h1>
-    <h2>ESTILO · CALIDAD · PRECISIÓN</h2>
+    <p>ESTILO · PRECISIÓN · PERSONALIDAD</p>
+    <a class="btn" href="#servicios">DESCUBRE NUESTROS SERVICIOS</a>
+</section>
+
+<section class="servicios" id="servicios">
+    <h2>NUESTROS SERVICIOS</h2>
+
+    <div class="servicio">
+        <span>Corte de cabello + cejas</span>
+        <span class="precio">$12.000</span>
+    </div>
+
+    <div class="servicio">
+        <span>Corte de cabello + barba</span>
+        <span class="precio">Precio por confirmar</span>
+    </div>
+</section>
+
+<section id="galeria">
+    <h2>NUESTROS TRABAJOS</h2>
+
+    <div class="galeria">
+        <img src="Screenshot_20261224-020406.jpg" alt="Trabajo de barbería 1">
+        <img src="IMG_0563.PNG" alt="Trabajo de barbería 2">
+        <img src="Screenshot_20261224-020426.jpg" alt="Trabajo de barbería 3">
+        <img src="1798088730405.jpg" alt="Trabajo de barbería 4">
+    </div>
+</section>
+
+<section class="nosotros">
+    <h2>CONÓCENOS</h2>
     <p>
-        Más que un corte, una experiencia.
-        Descubre tu estilo y luce tu mejor versión
-        con EDU BARBER SHOP.
+        En EDU BARBER SHOP trabajamos para ofrecerte
+        estilo, precisión y una experiencia profesional.
+        Tu imagen y estilo son nuestra prioridad.
     </p>
-    <a class="btn" href="https://wa.me/56921739981">
-        RESERVAR HORA
+</section>
+
+<section class="contacto" id="contacto">
+    <h2>CONTÁCTANOS</h2>
+
+    <p><strong>Dirección:</strong></p>
+    <p>Avenida Lo Errázuriz 1124, Cerrillos, Santiago</p>
+
+    <a class="btn"
+       href="https://wa.me/56921739981"
+       target="_blank" rel="noopener noreferrer">
+       RESERVAR POR WHATSAPP
     </a>
-</section>
-
-<section id="servicios">
-    <h2 class="section-title">NUESTROS SERVICIOS</h2>
-    <p class="description">
-        Calidad y estilo en cada detalle.
-    </p>
-
-    <div class="services">
-
-        <div class="service">
-            <h3>CORTE DE CABELLO + CEJAS</h3>
-            <p>Un estilo limpio y definido.</p>
-            <div class="price">$12.000</div>
-        </div>
-
-        <div class="service">
-            <h3>CORTE + CEJAS + BARBA</h3>
-            <p>Un servicio completo para tu estilo.</p>
-            <div class="price">$16.000</div>
-        </div>
-
-    </div>
-</section>
-
-<section class="gallery" id="galeria">
-    <h2 class="section-title">NUESTRA BARBERÍA</h2>
-    <p class="description">
-        Conoce nuestro trabajo y nuestro espacio.
-    </p>
-
-    <div class="photos">
-        <img src="../IMG-20261223-WA0013.jpg" alt="Trabajo de barbería 1">
-        <img src="../IMG-20261223-WA0011%20-%20copia.jpg" alt="Trabajo de barbería 2">
-        <img src="../IMG-20261223-WA0010%20-%20copia%20-%20copia.jpg" alt="Trabajo de barbería 3">
-        <img src="../file_00000000357c920e95a25f55e9cf0ece.png" alt="Trofeos y reconocimientos">
-    </div>
-</section>
-
-<section class="about">
-    <h2 class="section-title">SOBRE NOSOTROS</h2>
-    <p>
-        En EDU BARBER SHOP nos apasiona el arte de la barbería.
-        Trabajamos para ofrecer atención de calidad, buenos estilos
-        y una experiencia profesional para cada cliente.
-    </p>
-</section>
-
-<section class="contact" id="contacto">
-    <h2 class="section-title">CONTÁCTANOS</h2>
-
-    <p><strong>Dirección:</strong><br>
-    Avenida Lo Errázuriz 1124, Cerrillos,<br>
-    Región Metropolitana, Santiago, Chile.</p>
-
-    <p><strong>WhatsApp:</strong><br>
-    +56 9 2173 9981</p>
-
-    <a class="btn" href="https://wa.me/56921739981">
-        HABLAR POR WHATSAPP
-    </a>
-
-    <div class="social">
-        <p><strong>SÍGUENOS</strong></p>
-        <a href="https://www.instagram.com/edu_.barber/" target="_blank" rel="noopener noreferrer">
-            INSTAGRAM
-        </a>
-        <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">
-            FACEBOOK
-        </a>
-    </div>
 </section>
 
 </main>
 
 <footer>
-    © 2026 EDU BARBER SHOP · TODOS LOS DERECHOS RESERVADOS
+    <p>EDU BARBER SHOP © 2026</p>
+    <p>ESTILO Y PERSONALIDAD</p>
 </footer>
 
 </body>
