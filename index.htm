@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EDU BARBER SHOP</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: white;
+    color: #111;
+}
+
+header {
+    padding: 25px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #ddd;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+nav a {
+    color: #111;
+    text-decoration: none;
+    margin-left: 22px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.hero {
+    min-height: 420px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 7vw, 75px);
+    letter-spacing: 5px;
+}
+
+.hero p {
+    margin-top: 18px;
+    font-size: 17px;
+    color: #555;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 28px;
+    padding: 15px 30px;
+    background: #111;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: .3s;
+}
+
+.btn:hover {
+    background: #444;
+}
+
+section {
+    padding: 65px 8%;
+}
+
+h2 {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 35px;
+    letter-spacing: 2px;
+}
+
+.servicios {
+    background: #f7f7f7;
+}
+
+.servicio {
+    max-width: 650px;
+    margin: 15px auto;
+    padding: 22px;
+    border-bottom: 1px solid #ccc;
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    font-size: 16px;
+}
+
+.precio {
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.galeria {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.galeria img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    display: block;
+    background: #eee;
+}
+
+.nosotros {
+    text-align: center;
+    background: #f7f7f7;
+    line-height: 1.8;
+}
+
+.contacto {
+    text-align: center;
+    line-height: 2;
+}
+
+.direccion {
+    color: #111;
+    text-decoration: underline;
+}
+
+.redes {
+    background: #f7f7f7;
+    text-align: center;
+}
+
+.redes a {
+    display: inline-block;
+    color: #111;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 12px;
+    border: 1px solid #111;
+    padding: 14px 22px;
+    transition: .3s;
+}
+
+.redes a:hover {
+    background: #111;
+    color: white;
+}
+
+.numero {
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+@media(max-width: 650px) {
+    header {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 0;
+        font-size: 12px;
+    }
+
+    .galeria {
+        grid-template-columns: 1fr;
+    }
+
+    .galeria img {
+        height: 300px;
+    }
+
+    .servicio {
+        font-size: 14px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">EDU BARBER SHOP</div>
+    <nav>
+        <a href="#inicio">INICIO</a>
+        <a href="#servicios">SERVICIOS</a>
+        <a href="#galeria">GALERÍA</a>
+        <a href="#redes">REDES</a>
+        <a href="#contacto">CONTACTO</a>
+    </nav>
+</header>
+
+<main>
+
+<section class="hero" id="inicio">
+    <h1>EDU BARBER SHOP</h1>
+    <p>ESTILO · PRECISIÓN · PERSONALIDAD</p>
+    <a class="btn" href="#servicios">
+        DESCUBRE NUESTROS SERVICIOS
+    </a>
+</section>
+
+<section class="servicios" id="servicios">
+    <h2>NUESTROS SERVICIOS</h2>
+
+    <div class="servicio">
+        <span>Corte de cabello + cejas</span>
+        <span class="precio">$12.000</span>
+    </div>
+
+    <div class="servicio">
+        <span>Corte de cabello + barba + cejas</span>
+        <span class="precio">$16.000</span>
+    </div>
+</section>
+
+<section id="galeria">
+    <h2>NUESTROS TRABAJOS</h2>
+
+    <div class="galeria">
+        <img src="../Screenshot_20261224-020406.jpg" alt="Trabajo de barbería 1">
+        <img src="../IMG_0563.PNG" alt="Trabajo de barbería 2">
+        <img src="../Screenshot_20261224-020426.jpg" alt="Trabajo de barbería 3">
+        <img src="../1798088730405.jpg" alt="Trabajo de barbería 4">
+    </div>
+</section>
+
+<section class="nosotros">
+    <h2>CONÓCENOS</h2>
+    <p>
+        En EDU BARBER SHOP trabajamos para ofrecerte
+        estilo, precisión y una experiencia profesional.
+        Tu imagen y estilo son nuestra prioridad.
+    </p>
+</section>
+
+<section class="redes" id="redes">
+    <h2>SÍGUENOS EN NUESTRAS REDES</h2>
+
+    <a href="https://www.instagram.com/edu_.barber/"
+       target="_blank" rel="noopener">
+       INSTAGRAM @edu_.barber
+    </a>
+
+    <a href="https://www.facebook.com/search/top?q=Edu%20Barber%20online%20academy"
+       target="_blank" rel="noopener">
+       FACEBOOK EDU BARBER ONLINE ACADEMY
+    </a>
+</section>
+
+<section class="contacto" id="contacto">
+    <h2>CONTÁCTANOS</h2>
+
+    <p><strong>Dirección:</strong></p>
+
+    <p>
+        <a class="direccion"
+           href="https://www.google.com/maps/search/?api=1&amp;query=Avenida+Lo+Errázuriz+1124+Cerrillos+Región+Metropolitana+de+Santiago+Chile"
+           target="_blank" rel="noopener">
+           Avenida Lo Errázuriz 1124, Cerrillos,
+           Región Metropolitana de Santiago, Chile
+        </a>
+    </p>
+
+    <p><strong>WhatsApp:</strong></p>
+    <p class="numero">+56 9 2173 9981</p>
+
+    <a class="btn"
+       href="https://wa.me/56921739981"
+       target="_blank" rel="noopener">
+       RESERVAR POR WHATSAPP
+    </a>
+</section>
+
+</main>
+
+<footer>
+    <p>EDU BARBER SHOP © 2026</p>
+    <p>ESTILO Y PERSONALIDAD</p>
+</footer>
+
+</body>
+</html>
