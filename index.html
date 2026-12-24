@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EDU BARBER SHOP | Barbería Profesional</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fff;
+    color: #111;
+}
+
+header {
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #111;
+    background: white;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+.logo span {
+    border-bottom: 3px solid #111;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #111;
+    font-size: 13px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+nav a:hover {
+    opacity: .5;
+}
+
+.hero {
+    min-height: 570px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 70px 20px;
+    background: #f5f5f5;
+}
+
+.hero-content {
+    max-width: 850px;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 8vw, 85px);
+    font-weight: 900;
+    letter-spacing: 5px;
+}
+
+.hero h1 span {
+    border-bottom: 5px solid #111;
+}
+
+.hero p {
+    font-size: 19px;
+    margin: 25px 0;
+    color: #555;
+    line-height: 1.7;
+}
+
+.btn {
+    display: inline-block;
+    background: #111;
+    color: white;
+    padding: 16px 32px;
+    text-decoration: none;
+    font-weight: bold;
+    letter-spacing: 1px;
+    transition: .3s;
+}
+
+.btn:hover {
+    background: #444;
+    transform: translateY(-3px);
+}
+
+section {
+    padding: 85px 8%;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-title h2 {
+    font-size: 36px;
+    letter-spacing: 3px;
+    font-weight: 900;
+}
+
+.section-title p {
+    color: #777;
+    margin-top: 12px;
+}
+
+.about {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+}
+
+.about h2 {
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.about p {
+    color: #555;
+    line-height: 1.9;
+    margin-bottom: 18px;
+}
+
+.about img {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+    border: 2px solid #111;
+}
+
+.services {
+    background: #f5f5f5;
+}
+
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    max-width: 850px;
+    margin: auto;
+}
+
+.service-card {
+    background: white;
+    border: 1px solid #111;
+    padding: 35px 25px;
+    text-align: center;
+    transition: .3s;
+}
+
+.service-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px #0001;
+}
+
+.service-card h3 {
+    font-size: 19px;
+    margin-bottom: 18px;
+}
+
+.price {
+    font-size: 32px;
+    font-weight: 900;
+}
+
+.service-card p {
+    color: #777;
+    margin-top: 10px;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.gallery-grid img {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    border: 2px solid #111;
+    transition: .3s;
+}
+
+.gallery-grid img:hover {
+    transform: scale(1.015);
+}
+
+.awards {
+    background: #111;
+    color: white;
+    text-align: center;
+}
+
+.awards h2 {
+    font-size: 36px;
+    margin-bottom: 25px;
+}
+
+.awards p {
+    color: #ccc;
+    line-height: 1.9;
+    max-width: 700px;
+    margin: auto;
+}
+
+.awards img {
+    width: 100%;
+    max-width: 520px;
+    margin-top: 35px;
+    border: 2px solid white;
+}
+
+.contact {
+    text-align: center;
+}
+
+.contact p {
+    margin: 18px 0;
+    color: #555;
+    line-height: 1.7;
+}
+
+.contact strong {
+    color: #111;
+}
+
+.socials {
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.socials a {
+    padding: 13px 22px;
+    color: white;
+    background: #111;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+footer {
+    background: #111;
+    color: white;
+    padding: 30px 15px;
+    text-align: center;
+}
+
+footer p {
+    color: #aaa;
+    font-size: 13px;
+    margin-top: 10px;
+}
+
+@media(max-width: 750px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        gap: 13px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    nav a {
+        font-size: 11px;
+    }
+
+    .about {
+        grid-template-columns: 1fr;
+    }
+
+    .about img {
+        height: 350px;
+    }
+
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-grid img {
+        height: 380px;
+    }
+
+    .service-grid {
+        grid-template-columns: 1fr;
+    }
+
+    section {
+        padding: 65px 6%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">EDU <span>BARBER</span></div>
+
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#galeria">Galería</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+</header>
+
+<section class="hero" id="inicio">
+    <div class="hero-content">
+        <h1>EDU <span>BARBER</span> SHOP</h1>
+
+        <p>
+            El arte de transformar estilos.<br>
+            Precisión, técnica y pasión en cada corte.
+            Tu imagen merece un trabajo profesional.
+        </p>
+
+        <a href="#servicios" class="btn">DESCUBRE NUESTROS SERVICIOS</a>
+    </div>
+</section>
+
+<section class="about" id="nosotros">
+    <div>
+        <h2>Más que un corte, una experiencia.</h2>
+
+        <p>
+            En EDU BARBER SHOP creemos que cada corte
+            representa una personalidad y un estilo único.
+        </p>
+
+        <p>
+            Trabajamos con dedicación, creatividad y
+            atención al detalle para entregar resultados
+            profesionales en cada visita.
+        </p>
+
+        <p>
+            Nuestro compromiso es seguir creciendo,
+            perfeccionando técnicas y llevando el arte
+            de la barbería al siguiente nivel.
+        </p>
+
+        <a href="#contacto" class="btn">CONTÁCTANOS</a>
+    </div>
+
+    <img src="foto1.webp" alt="Trabajo profesional de barbería">
+</section>
+
+<section class="services" id="servicios">
+    <div class="section-title">
+        <h2>NUESTROS SERVICIOS</h2>
+        <p>Calidad y precisión en cada detalle.</p>
+    </div>
+
+    <div class="service-grid">
+
+        <div class="service-card">
+            <h3>Corte de cabello + cejas</h3>
+            <div class="price">$12.000</div>
+            <p>Un estilo completo y definido.</p>
+        </div>
+
+        <div class="service-card">
+            <h3>Corte de cabello + barba + cejas</h3>
+            <div class="price">$16.000</div>
+            <p>Una experiencia completa de barbería.</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="galeria">
+    <div class="section-title">
+        <h2>NUESTROS TRABAJOS</h2>
+        <p>El resultado habla por sí solo.</p>
+    </div>
+
+    <div class="gallery-grid">
+        <img src="foto1.webp" alt="Corte con degradado">
+        <img src="foto2.webp" alt="Barbero y sus trofeos">
+        <img src="foto3.webp" alt="Corte de cabello rizado">
+        <img src="foto4.webp" alt="Corte estilo mullet">
+    </div>
+</section>
+
+<section class="awards">
+    <h2>DEDICACIÓN Y RECONOCIMIENTO</h2>
+
+    <p>
+        La barbería es un arte que requiere disciplina,
+        aprendizaje y pasión.
+        Cada experiencia y cada desafío representan
+        una oportunidad para seguir creciendo
+        profesionalmente.
+    </p>
+
+    <img src="foto2.webp" alt="Trofeos y reconocimientos">
+</section>
+
+<section class="contact" id="contacto">
+    <div class="section-title">
+        <h2>VISÍTANOS</h2>
+        <p>Tu próximo estilo comienza aquí.</p>
+    </div>
+
+    <p><strong>BARBERÍA:</strong> EDU BARBER SHOP</p>
+
+    <p>
+        <strong>DIRECCIÓN:</strong><br>
+        Avenida Lo Errázuriz 1124,<br>
+        Cerrillos, Región Metropolitana, Chile.
+    </p>
+
+    <p>
+        <strong>WHATSAPP:</strong><br>
+        +56 9 2173 9981
+    </p>
+
+    <div class="socials">
+
+        <a href="https://wa.me/56921739981" target="_blank" rel="noopener noreferrer">
+            RESERVAR POR WHATSAPP
+        </a>
+
+        <a href="https://www.instagram.com/edu_.barber/"
+           target="_blank" rel="noopener noreferrer">
+            INSTAGRAM
+        </a>
+
+        <a href="https://www.facebook.com/search/top?q=Edu%20Barber%20online%20academy"
+           target="_blank" rel="noopener noreferrer">
+            FACEBOOK
+        </a>
+
+    </div>
+
+    <p><strong>Instagram:</strong> @edu_.barber</p>
+    <p><strong>Facebook:</strong> Edu Barber online academy</p>
+</section>
+
+<footer>
+    <h3>EDU BARBER SHOP</h3>
+    <p>El arte del corte está en los detalles.</p>
+    <p>© 2026 EDU BARBER SHOP. Todos los derechos reservados.</p>
+</footer>
+
+</body>
+</html>
