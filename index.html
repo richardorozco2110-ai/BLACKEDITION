@@ -133,6 +133,38 @@ h2 {
     line-height: 2;
 }
 
+.direccion {
+    color: #111;
+    text-decoration: underline;
+}
+
+.redes {
+    background: #f7f7f7;
+    text-align: center;
+}
+
+.redes a {
+    display: inline-block;
+    color: #111;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 12px;
+    border: 1px solid #111;
+    padding: 14px 22px;
+    transition: .3s;
+}
+
+.redes a:hover {
+    background: #111;
+    color: white;
+}
+
+.numero {
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
 footer {
     background: #111;
     color: white;
@@ -146,8 +178,15 @@ footer {
         gap: 18px;
     }
 
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
     nav a {
-        margin: 0 7px;
+        margin: 0;
         font-size: 12px;
     }
 
@@ -157,6 +196,10 @@ footer {
 
     .galeria img {
         height: 300px;
+    }
+
+    .servicio {
+        font-size: 14px;
     }
 }
 </style>
@@ -170,6 +213,7 @@ footer {
         <a href="#inicio">INICIO</a>
         <a href="#servicios">SERVICIOS</a>
         <a href="#galeria">GALERÍA</a>
+        <a href="#redes">REDES</a>
         <a href="#contacto">CONTACTO</a>
     </nav>
 </header>
@@ -179,7 +223,9 @@ footer {
 <section class="hero" id="inicio">
     <h1>EDU BARBER SHOP</h1>
     <p>ESTILO · PRECISIÓN · PERSONALIDAD</p>
-    <a class="btn" href="#servicios">DESCUBRE NUESTROS SERVICIOS</a>
+    <a class="btn" href="#servicios">
+        DESCUBRE NUESTROS SERVICIOS
+    </a>
 </section>
 
 <section class="servicios" id="servicios">
@@ -188,11 +234,6 @@ footer {
     <div class="servicio">
         <span>Corte de cabello + cejas</span>
         <span class="precio">$12.000</span>
-    </div>
-
-    <div class="servicio">
-        <span>Corte de cabello + barba</span>
-        <span class="precio">Precio por confirmar</span>
     </div>
 
     <div class="servicio">
@@ -205,10 +246,10 @@ footer {
     <h2>NUESTROS TRABAJOS</h2>
 
     <div class="galeria">
-        <img src="../../Screenshot_20261224-020406.jpg" alt="Trabajo de barbería 1">
-        <img src="../../IMG_0563.PNG" alt="Trabajo de barbería 2">
-        <img src="../../Screenshot_20261224-020426.jpg" alt="Trabajo de barbería 3">
-        <img src="../../1798088730405.jpg" alt="Trabajo de barbería 4">
+        <img src="../Screenshot_20261224-020406.jpg" alt="Trabajo de barbería 1">
+        <img src="../IMG_0563.PNG" alt="Trabajo de barbería 2">
+        <img src="../Screenshot_20261224-020426.jpg" alt="Trabajo de barbería 3">
+        <img src="../1798088730405.jpg" alt="Trabajo de barbería 4">
     </div>
 </section>
 
@@ -221,15 +262,40 @@ footer {
     </p>
 </section>
 
+<section class="redes" id="redes">
+    <h2>SÍGUENOS EN NUESTRAS REDES</h2>
+
+    <a href="https://www.instagram.com/edu_.barber/"
+       target="_blank" rel="noopener">
+       INSTAGRAM @edu_.barber
+    </a>
+
+    <a href="https://www.facebook.com/search/top?q=Edu%20Barber%20online%20academy"
+       target="_blank" rel="noopener">
+       FACEBOOK EDU BARBER ONLINE ACADEMY
+    </a>
+</section>
+
 <section class="contacto" id="contacto">
     <h2>CONTÁCTANOS</h2>
 
     <p><strong>Dirección:</strong></p>
-    <p>Avenida Lo Errázuriz 1124, Cerrillos, Santiago</p>
+
+    <p>
+        <a class="direccion"
+           href="https://www.google.com/maps/search/?api=1&amp;query=Avenida+Lo+Errázuriz+1124+Cerrillos+Región+Metropolitana+de+Santiago+Chile"
+           target="_blank" rel="noopener">
+           Avenida Lo Errázuriz 1124, Cerrillos,
+           Región Metropolitana de Santiago, Chile
+        </a>
+    </p>
+
+    <p><strong>WhatsApp:</strong></p>
+    <p class="numero">+56 9 2173 9981</p>
 
     <a class="btn"
        href="https://wa.me/56921739981"
-       target="_blank" rel="noopener noreferrer">
+       target="_blank" rel="noopener">
        RESERVAR POR WHATSAPP
     </a>
 </section>
